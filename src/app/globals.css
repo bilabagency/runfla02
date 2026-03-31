@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Archivo:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
+@import "tailwindcss";
+
+@theme inline {
+  --color-bg: #FAF6F1;
+  --color-fg: #1a1716;
+  --color-pink: #D94F9A;
+  --color-pink-dim: #b84082;
+  --color-warm: #5C3A3A;
+  --color-warm-light: #7a5252;
+  --color-cream: #F0E8DE;
+  --color-cream-dark: #d9cec1;
+  --color-muted: #9a8e85;
+  --color-muted-dark: #6b6059;
+  --color-border: #e3dbd2;
+  --color-surface: #FFFFFF;
+  --font-display: 'Playfair Display', serif;
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Archivo', sans-serif;
+}
+
+body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-body);
+}
+
+::selection {
+  background: var(--color-pink);
+  color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0.015;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
